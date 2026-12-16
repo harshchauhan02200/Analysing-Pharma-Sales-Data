@@ -2,6 +2,9 @@
 
 💊 Pharmaceutical Sales Data Analysis Using Python
 
+project url:- https://roadmap.sh/projects/pharmaceutical-sales-data
+
+
 📌 Project Overview
 
 This project focuses on analyzing historical pharmaceutical sales data to identify sales patterns, understand drug category performance, and explore seasonal trends in medicine demand.
